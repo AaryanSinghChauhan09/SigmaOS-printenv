@@ -23,4 +23,8 @@ cargo fmt --check
 
 ## Component notes
 
-- printenv(1)-compatible system information tool
+- printenv(1)-compatible environment variable printer: faithful port
+  of GNU coreutils printenv — raw `environ` iteration, NAME-prefix
+  match ending at `=`, `+iu:0` POSIX-order getopt, `-0/--null`, silent
+  `usage(2)` for `-i`/`-u`, and the locale-dependent
+  translation-bugs line in `--help` (`emit_ancillary_info`).
