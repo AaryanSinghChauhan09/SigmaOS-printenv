@@ -28,3 +28,7 @@ cargo fmt --check
   match ending at `=`, `+iu:0` POSIX-order getopt, `-0/--null`, silent
   `usage(2)` for `-i`/`-u`, and the locale-dependent
   translation-bugs line in `--help` (`emit_ancillary_info`).
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-printenv-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
