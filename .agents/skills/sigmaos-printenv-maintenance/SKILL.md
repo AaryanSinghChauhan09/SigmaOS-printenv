@@ -1,6 +1,6 @@
 ---
 name: sigmaos-printenv-maintenance
-description: Maintain SigmaOS-printenv (system): printenv(1)-compatible system information tool
+description: "Maintain SigmaOS-printenv (system): printenv(1)-compatible system information tool"
 ---
 
 # SigmaOS-printenv Maintenance & Parity Skill
