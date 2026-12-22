@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  printenv
+- Provides:  `printenv`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
