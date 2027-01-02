@@ -1,6 +1,7 @@
 ## SigmaOS-printenv
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-printenv — Development Plan
 - [printenv_Wiki](printenv_Wiki.md) — SigmaOS-printenv Component Wiki
 
 ## Fleet
