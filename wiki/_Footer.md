@@ -1,0 +1,1 @@
+**SigmaOS-printenv** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-printenv) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-printenv/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
